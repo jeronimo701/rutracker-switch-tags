@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         RuTracker — метки Switch
+// @name         Рутрекер — метки
 // @namespace    local.rutracker.switch.tags
-// @version      1.0.2
+// @version      1.0.3
 // @author       jeronimo701
 // @homepageURL  https://github.com/jeronimo701/rutracker-switch-tags
 // @supportURL   https://github.com/jeronimo701/rutracker-switch-tags/issues
