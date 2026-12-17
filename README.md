@@ -1,8 +1,10 @@
+![Рутрекер — метки](docs/banner.svg)
+
 # Рутрекер — метки
 
-**Цветные метки и скрытие тем по вашим правилам.** Пользовательский скрипт для Tampermonkey: помогает быстрее ориентироваться в списке тем RuTracker и результатах поиска.
+[**Установить актуальный скрипт с автообновлением**](https://raw.githubusercontent.com/jeronimo701/rutracker-switch-tags/main/rutracker-switch-tags.user.js) · [Последний релиз](https://github.com/jeronimo701/rutracker-switch-tags/releases/latest) · [История изменений](CHANGELOG.md) · [Все выпуски](https://github.com/jeronimo701/rutracker-switch-tags/releases)
 
-[**Установить 1.0.3 с автообновлением**](https://raw.githubusercontent.com/jeronimo701/rutracker-switch-tags/main/rutracker-switch-tags.user.js) · [Релизы](https://github.com/jeronimo701/rutracker-switch-tags/releases) · [История изменений](CHANGELOG.md)
+**Цветные метки и скрытие тем по вашим правилам.** Пользовательский скрипт для Tampermonkey: помогает быстрее ориентироваться в списке тем RuTracker и результатах поиска.
 
 ![Метки в списке тем; названия игр размыты](docs/screenshots/topics-blurred.png)
 
@@ -18,7 +20,7 @@
 ## Установка
 
 1. Установите Tampermonkey в браузер и включите разрешение на пользовательские скрипты, если браузер его запрашивает.
-2. Откройте ссылку **«Установить 1.0.3 с автообновлением»** выше и подтвердите установку в Tampermonkey.
+2. Откройте ссылку **«Установить актуальный скрипт с автообновлением»** выше и подтвердите установку в Tampermonkey.
 3. Откройте список тем или поиск на `rutracker.org`. Кнопка **«Метки»** открывает панель управления.
 4. Если установлена опубликованная версия 1.0.2, запустите проверку обновлений в Tampermonkey — новая версия называется «Рутрекер — метки». Адреса обновления, namespace и ключ хранения настроек сохранены.
 
